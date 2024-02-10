@@ -1,7 +1,7 @@
 Welcome to the Graphify wiki!
 # Code style
 ### Порядок расположения членов в классе
-```
+```C#
 public class Template
 {
     // Constant Fields
