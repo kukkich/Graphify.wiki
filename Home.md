@@ -1,6 +1,6 @@
 Welcome to the Graphify wiki!
 # Code style
-### Порядок расположения членов в классе
+## Порядок расположения членов в классе
 ```C#
 public class Template
 {
@@ -48,3 +48,32 @@ public class Template
     private void PrivateMethod() { }
 }
 ```
+## Используйте ранний выход из метода для лучшей читаемости
+### Плохой вариант:
+```
+public void BadMethod()
+{
+    var result = DoSomething();
+
+    if (result.IsSucceed)
+    {
+        // method continue
+        // ...
+    }
+    throw new Exception();
+    // or return something
+}
+```
+### Правильный вариант:
+public void GoodMethod()
+{
+    var result = DoSomething();
+    if (!result.IsSucceed)
+    {
+        throw new Exception();
+        // or return something
+    }
+
+    // method continue
+    // ...
+}
