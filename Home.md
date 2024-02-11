@@ -3,7 +3,13 @@ Welcome to the Graphify wiki!
 ## Именование
 Используйте camaleCase
 Переменные и параметры методов именуются с маленькой буквы:
-`var area = Math.PI * _radius * _radius;`
+```cs
+public double GetCircleArea(double radius)
+{
+    var area = Math.PI * radius * radius;
+    return area;
+}
+```
 
 Классы и все их члены (свойства, методы, константы, события, индексеры и т.д.) именуются с большой буквы:
 ```cs
