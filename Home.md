@@ -135,7 +135,30 @@ this.WhenActivated(disposables =>
 });
 ```
 ## В целом старайтесь избегать неявностей. Например, модификатор членов класса по умолчанию private, однако, если вы добавляете приватный член, указывайте это явно:
+### Неправильно:
+```cs
+public class Circle
+{
+    readonly int _radius;
 
+    public Circle(int radius)
+    {
+        _radius = radius;
+    }
+}
+```
+### Правильно:
+```cs
+public class Circle
+{
+    private readonly int _radius;
+
+    public Circle(int radius)
+    {
+        _radius = radius;
+    }
+}
+```
 ## Используйте ранний выход из метода для лучшей читаемости
 ### Плохой вариант:
 ```cs
