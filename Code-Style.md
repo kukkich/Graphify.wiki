@@ -59,6 +59,17 @@ public class Template
     protected const int ProtectedConstant = 2;
     private const int PrivateConstant = 3;
 
+    // Properties
+    public static int PublicStaticProperty { get; set; }
+    public int PublicProperty { get; set; }
+    protected static int ProtectedStaticProperty { get; set; }
+    protected int ProtectedProperty { get; set; }
+    private static int PrivateStaticProperty { get; set; }
+    private int PrivateProperty { get; set; }
+
+    // INDEXERS (if any)
+    // public int this[int index] { get { return 0; } set { } }
+
     // Fields
     public static int PublicStaticField;
     public int PublicField;
@@ -77,17 +88,6 @@ public class Template
 
     // INTERFACE IMPLEMENTATIONS (if any)
     // e.g., public void SomeMethod() { }
-
-    // Properties
-    public static int PublicStaticProperty { get; set; }
-    public int PublicProperty { get; set; }
-    protected static int ProtectedStaticProperty { get; set; }
-    protected int ProtectedProperty { get; set; }
-    private static int PrivateStaticProperty { get; set; }
-    private int PrivateProperty { get; set; }
-
-    // INDEXERS (if any)
-    // public int this[int index] { get { return 0; } set { } }
 
     // Methods 
     public static void PublicStaticMethod() { }
